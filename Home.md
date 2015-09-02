@@ -15,6 +15,9 @@
 * Get prebuilts:  
 `./vendor/cm/get-prebuilts`  
 
+* Apply patches:  
+`./device/samsung/msm7x27a-common/patches/install.sh`  
+
 * Setup environment:  
 `. build/envsetup.sh`  
 
